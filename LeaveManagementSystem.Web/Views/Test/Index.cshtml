@@ -1,0 +1,16 @@
+﻿
+@model LeaveManagementSystem.Web.Models.TestViewModel
+
+@{
+    ViewData["Title"] = "Test View";
+}
+    
+
+<h1>Hello from Test Controller</h1>
+<h2>Your name is :@Model.Name</h2>
+<h2>Your age is :@Model.Age</h2>
+<h2>Your email is :@Model.Email</h2>    
+@if(Model.DateOfBirth.HasValue)
+{
+    <h2>Your date of birth is :@Model.DateOfBirth</h2>
+}
