@@ -20,3 +20,121 @@ html {
 body {
   margin-bottom: 60px;
 }
+
+.hero-section {
+  padding: 5rem 1rem 3rem;
+  background: linear-gradient(135deg, #258cfb 0%, #6f42c1 100%);
+  color: #fff;
+  border-radius: 0 0 2rem 2rem;
+  margin: -1rem -0.75rem 2rem;
+}
+
+.hero-section .lead {
+  color: rgba(255, 255, 255, 0.9) !important;
+}
+
+.hero-section .btn-outline-secondary {
+  color: #fff;
+  border-color: #fff;
+}
+
+.hero-section .btn-outline-secondary:hover {
+  background-color: #fff;
+  color: #258cfb;
+}
+
+.features-section .feature-card {
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+  border-radius: 1rem;
+}
+
+.features-section .feature-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.1) !important;
+}
+
+.feature-emoji {
+  font-size: 2.5rem;
+  line-height: 1;
+}
+
+.pricing-page {
+  padding: 2.5rem 0 4rem;
+}
+
+.pricing-heading {
+  max-width: 720px;
+  margin: 0 auto 2.5rem;
+}
+
+.pricing-eyebrow {
+  color: #6f42c1;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.pricing-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 1rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pricing-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 1rem 2rem rgba(31, 41, 55, 0.1);
+}
+
+.pricing-card-featured {
+  border: 2px solid #6f42c1;
+  box-shadow: 0 0.75rem 2rem rgba(111, 66, 193, 0.12);
+}
+
+.pricing-card .card-body {
+  padding: 2rem;
+}
+
+.pricing-price {
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+}
+
+.pricing-unit {
+  min-height: 1.5rem;
+  color: #6c757d;
+  font-size: 0.9rem;
+}
+
+.pricing-feature-list {
+  list-style: none;
+  padding: 0;
+}
+
+.pricing-feature-list li {
+  display: flex;
+  gap: 0.65rem;
+  margin-bottom: 0.9rem;
+}
+
+.pricing-feature-check {
+  color: #198754;
+  font-weight: 700;
+}
+
+.pricing-details {
+  border-radius: 1rem;
+  background: #f6f3fb;
+}
+
+@media (max-width: 575.98px) {
+  .pricing-page {
+    padding-top: 1rem;
+  }
+
+  .pricing-card .card-body {
+    padding: 1.5rem;
+  }
+}

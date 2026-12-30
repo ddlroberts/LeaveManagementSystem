@@ -2,7 +2,53 @@
     ViewData["Title"] = "Home Page";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
-</div>
+<section class="hero-section text-center">
+    <div class="hero-content">
+        <h1 class="display-4 fw-bold mb-3">Leave Management System</h1>
+        <p class="lead text-muted mb-4">Simplify time-off requests, approvals, and tracking &mdash; all in one place.</p>
+        <div class="d-flex justify-content-center gap-3 flex-wrap">
+            <a asp-area="Identity" asp-page="/Account/Register" class="btn btn-primary btn-lg px-4">Get Started</a>
+            <a asp-area="" asp-controller="Home" asp-action="Pricing" class="btn btn-outline-light btn-lg px-4">View plans</a>
+            <a asp-area="Identity" asp-page="/Account/Login" class="btn btn-outline-secondary btn-lg px-4">Sign In</a>
+        </div>
+    </div>
+</section>
+
+<section class="features-section py-5">
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="feature-card card h-100 shadow-sm border-0">
+                <div class="card-body text-center p-4">
+                    <div class="feature-icon mb-3">
+                        <i class="bi bi-calendar-check"></i>
+                        <span class="feature-emoji">📅</span>
+                    </div>
+                    <h5 class="card-title fw-semibold">Request Leave</h5>
+                    <p class="card-text text-muted">Submit leave requests in seconds and track their status in real time.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="feature-card card h-100 shadow-sm border-0">
+                <div class="card-body text-center p-4">
+                    <div class="feature-icon mb-3">
+                        <span class="feature-emoji">✅</span>
+                    </div>
+                    <h5 class="card-title fw-semibold">Quick Approvals</h5>
+                    <p class="card-text text-muted">Managers can review and approve requests with a single click.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="feature-card card h-100 shadow-sm border-0">
+                <div class="card-body text-center p-4">
+                    <div class="feature-icon mb-3">
+                        <span class="feature-emoji">📊</span>
+                    </div>
+                    <h5 class="card-title fw-semibold">Track Balances</h5>
+                    <p class="card-text text-muted">Keep an eye on remaining leave allowance and history at a glance.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
