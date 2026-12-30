@@ -12,7 +12,7 @@ namespace LeaveManagementSystem.Web.Controllers
                 Name = "John Doe",
                 Age = 30,
                 Email = "johndoe@example.com",  
-                //DateOfBirth = new DateTime(1993, 12, 01)
+                DateOfBirth = new DateTime(1993, 12, 01)
             };
             return View(data);
         }
