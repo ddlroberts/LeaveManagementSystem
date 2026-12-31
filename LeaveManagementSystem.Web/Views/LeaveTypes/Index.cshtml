@@ -1,0 +1,47 @@
+@model IEnumerable<LeaveManagementSystem.Web.Data.LeaveType>
+
+@{
+    ViewData["Title"] = "Leave Types";
+}
+
+<section class="hero-section text-center">
+    <div class="hero-content">
+        <h1 class="display-4 fw-bold mb-3">Leave Types</h1>
+        <p class="lead mb-4">Manage the types of leave available to your team.</p>
+        <a asp-action="Create" class="btn btn-outline-light btn-lg px-4">Create Leave Type</a>
+    </div>
+</section>
+
+<section class="py-4" aria-label="Leave types list">
+    <div class="card shadow-sm border-0 rounded-3">
+        <div class="card-body p-4">
+            <div class="table-responsive">
+                <table class="table align-middle mb-0">
+                    <thead>
+                        <tr>
+                            <th scope="col">@Html.DisplayNameFor(model => model.Name)</th>
+                            <th scope="col">Number of days</th>
+                            <th scope="col">Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in Model)
+                        {
+                            <tr>
+                                <td>@Html.DisplayFor(model => item.Name)</td>
+                                <td>@Html.DisplayFor(model => item.NumberOfDays)</td>
+                                <td>
+                                    <div class="d-flex gap-2 flex-wrap">
+                                        <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-outline-primary btn-sm">Details</a>
+                                        <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-outline-secondary btn-sm">Edit</a>
+                                        <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-outline-danger btn-sm">Delete</a>
+                                    </div>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</section>
